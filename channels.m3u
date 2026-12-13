@@ -86,5 +86,5 @@ https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="kinopremiera-hd" tvg-logo="https://ngrch.github.io/iptv/logos/kinopremiera.png", 208. Кинопремьера
 http://185.121.1.163:8083/Kinopremyera/index.m3u8
 
-#EXTINF:-1 group-title="Кинозалы Kinowalk", 209. Эра VHS
+#EXTINF:-1 tvg-id="era-vhs" group-title="Кинозалы Kinowalk",209. Эра VHS
 https://kinowalk.hopto.org/vhs90s_live
