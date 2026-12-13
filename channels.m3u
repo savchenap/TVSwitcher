@@ -35,9 +35,6 @@ https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="rentv" group-title="Федеральные",11. РЕН ТВ
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
 
-#EXTINF:-1 tvg-id="spas" group-title="Федеральные",12. Спас
-https://spas.mediacdn.ru/cdn/spas/playlist.m3u8
-
 #EXTINF:-1 tvg-id="sts" group-title="Федеральные",13. СТС
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
 
@@ -85,9 +82,6 @@ http://185.76.10.53:8080/srv5/dom_kino_premium/playlist.m3u8?cid=144&did=5366158
 
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="viasat-nature" tvg-logo="https://ngrch.github.io/iptv/logos/viju_nature.png", 206. Viju Nature
 https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
-
-#EXTINF:-1 group-title="Кино и сериалы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", 207. Viju History
-http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
 
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="kinopremiera-hd" tvg-logo="https://ngrch.github.io/iptv/logos/kinopremiera.png", 208. Кинопремьера
 http://185.121.1.163:8083/Kinopremyera/index.m3u8
