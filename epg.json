@@ -13,6 +13,78 @@
     "russia1.ru": {
       "source": "iptvx",
       "epg_id": "rossia1"
+    },
+    "match-tv": {
+      "source": "iptvx",
+      "epg_id": "match-tv"
+    },
+    "ntv": {
+      "source": "iptvx",
+      "epg_id": "ntv"
+    },
+    "5kanal-ru": {
+      "source": "iptvx",
+      "epg_id": "5kanal-ru"
+    },
+    "kultura": {
+      "source": "iptvx",
+      "epg_id": "kultura"
+    },
+    "rossia-24": {
+      "source": "iptvx",
+      "epg_id": "rossia-24"
+    },
+    "karusel": {
+      "source": "iptvx",
+      "epg_id": "karusel"
+    },
+    "otr": {
+      "source": "iptvx",
+      "epg_id": "otr"
+    },
+    "tvcentr": {
+      "source": "iptvx",
+      "epg_id": "tvcentr"
+    },
+    "rentv": {
+      "source": "iptvx",
+      "epg_id": "rentv"
+    },
+    "spas": {
+      "source": "iptvx",
+      "epg_id": "spas"
+    },
+    "sts": {
+      "source": "iptvx",
+      "epg_id": "sts"
+    },
+    "domashny": {
+      "source": "iptvx",
+      "epg_id": "domashny"
+    },
+    "tv3-ru": {
+      "source": "iptvx",
+      "epg_id": "tv3-ru"
+    },
+    "piatnica": {
+      "source": "iptvx",
+      "epg_id": "piatnica"
+    },
+    "zvezda": {
+      "source": "iptvx",
+      "epg_id": "zvezda"
+    },
+    "mir": {
+      "source": "iptvx",
+      "epg_id": "mir"
+    },
+    "tnt": {
+      "source": "iptvx",
+      "epg_id": "tnt"
+    },
+    "muztv": {
+      "source": "iptvx",
+      "epg_id": "muztv"
     }
   }
 }
