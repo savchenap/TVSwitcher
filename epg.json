@@ -1,7 +1,8 @@
+
 {
   "sources": {
     "iptvx": {
-      "name": "IPTVX|one",
+      "name": "IPTVX.one",
       "url": "https://iptvx.one/epg/epg.xml.gz"
     }
   },
@@ -50,10 +51,6 @@
       "source": "iptvx",
       "epg_id": "rentv"
     },
-    "spas": {
-      "source": "iptvx",
-      "epg_id": "spas"
-    },
     "sts": {
       "source": "iptvx",
       "epg_id": "sts"
@@ -85,6 +82,42 @@
     "muztv": {
       "source": "iptvx",
       "epg_id": "muztv"
+    },
+    "super": {
+      "source": "iptvx",
+      "epg_id": "super"
+    },
+    "tnt4": {
+      "source": "iptvx",
+      "epg_id": "tnt4"
+    },
+    "sts-love": {
+      "source": "iptvx",
+      "epg_id": "sts-love"
+    },
+    "russia1-kuban": {
+      "source": "iptvx",
+      "epg_id": "rossia1"
+    },
+    "mosfilm": {
+      "source": "iptvx",
+      "epg_id": "mosfilm"
+    },
+    "domkino": {
+      "source": "iptvx",
+      "epg_id": "domkino"
+    },
+    "domkino-premium": {
+      "source": "iptvx",
+      "epg_id": "domkino-premium"
+    },
+    "viasat-nature": {
+      "source": "iptvx",
+      "epg_id": "viasat-nature"
+    },
+    "kinopremiera-hd": {
+      "source": "iptvx",
+      "epg_id": "kinopremiera-hd"
     }
   }
 }
