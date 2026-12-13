@@ -2,10 +2,10 @@
 
 # Федеральные телеканалы 
 
-#EXTINF:-1 tvg-id="1tv.ru" group-title="Федеральные",1. Первый канал
+#EXTINF:-1 tvg-id="1tv.ru" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png" group-title="Федеральные",1. Первый канал
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
 
-#EXTINF:-1 tvg-id="russia1.ru" group-title="Федеральные",2. Россия 1 HD
+#EXTINF:-1 tvg-id="russia1.ru" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png" group-title="Федеральные",2. Россия 1 HD
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
 
 #EXTINF:-1 tvg-id="match-tv" group-title="Федеральные",3. Матч!
@@ -44,19 +44,19 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
 #EXTINF:-1 tvg-id="domashny" group-title="Федеральные",14. Домашний
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
 
-#EXTINF:-1 tvg-id="tv3-ru" group-title="Федеральные",15. ТВ3 HD
+#EXTINF:-1 tvg-id="tv3-ru" group-title="Федеральные",15. ТВ3
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
 
-#EXTINF:-1 tvg-id="piatnica" group-title="Федеральные",16. Пятница! HD
+#EXTINF:-1 tvg-id="piatnica" group-title="Федеральные",16. Пятница!
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
 
 #EXTINF:-1 tvg-id="zvezda" group-title="Федеральные",17. Звезда HD
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 
-#EXTINF:-1 tvg-id="mir" group-title="Федеральные",18. Мир HD
-https://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="mir" group-title="Федеральные",18. Мир
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
 
-#EXTINF:-1 tvg-id="tnt" group-title="Федеральные",19. ТНТ HD
+#EXTINF:-1 tvg-id="tnt" group-title="Федеральные",19. ТНТ
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
 
 #EXTINF:-1 tvg-id="muztv" group-title="Федеральные",20. Муз-ТВ
