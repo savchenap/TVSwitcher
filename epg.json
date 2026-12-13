@@ -85,10 +85,6 @@
     "muztv": {
       "source": "iptvx",
       "epg_id": "muztv"
-    },
-    "russia1-kuban": {
-      "source": "iptvx",
-      "epg_id": "rossia1"
     }
   }
 }
