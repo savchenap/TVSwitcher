@@ -61,3 +61,6 @@ https://bl.uma.media/live/317850/HLS/4614144_3/2/1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="muztv" group-title="Федеральные",20. Муз-ТВ
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
+
+#EXTINF:-1 tvg-id="russia1-kuban" group-title="Региональные",99. Россия 1 Кубань
+http://radio-live-mg.rtr-vesti.ru/vgtrkrtmp/kuban_r1.smil/playlist.m3u8
