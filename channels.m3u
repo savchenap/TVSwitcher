@@ -1,7 +1,63 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="1tv.ru" group-title="Основные",1. Первый канал
+# Федеральные телеканалы 
+
+#EXTINF:-1 tvg-id="1tv.ru" group-title="Федеральные",1. Первый канал
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
 
-#EXTINF:-1 tvg-id="russia1.ru" group-title="Основные",2. Россия 1
-https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
+#EXTINF:-1 tvg-id="russia1.ru" group-title="Федеральные",2. Россия 1 HD
+https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+
+#EXTINF:-1 tvg-id="match-tv" group-title="Федеральные",3. Матч!
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
+
+#EXTINF:-1 tvg-id="ntv" group-title="Федеральные",4. НТВ HD
+https://cdn.ntv.ru/ntv0_hd/tracks-v3a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="5kanal-ru" group-title="Федеральные",5. Пятый канал
+https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
+
+#EXTINF:-1 tvg-id="kultura" group-title="Федеральные",6. Россия К HD
+https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+
+#EXTINF:-1 tvg-id="rossia-24" group-title="Федеральные",7. Россия 24 HD
+https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/1080p.m3u8
+
+#EXTINF:-1 tvg-id="karusel" group-title="Федеральные",8. Карусель
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
+
+#EXTINF:-1 tvg-id="otr" group-title="Федеральные",9. ОТР
+https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
+
+#EXTINF:-1 tvg-id="tvcentr" group-title="Федеральные",10. ТВ Центр
+https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="rentv" group-title="Федеральные",11. РЕН ТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
+
+#EXTINF:-1 tvg-id="spas" group-title="Федеральные",12. Спас
+https://spas.mediacdn.ru/cdn/spas/playlist.m3u8
+
+#EXTINF:-1 tvg-id="sts" group-title="Федеральные",13. СТС
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
+
+#EXTINF:-1 tvg-id="domashny" group-title="Федеральные",14. Домашний
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
+
+#EXTINF:-1 tvg-id="tv3-ru" group-title="Федеральные",15. ТВ3 HD
+https://bl.uma.media/live/317846/HLS/4614144_3/2/1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="piatnica" group-title="Федеральные",16. Пятница! HD
+https://bl.uma.media/live/317843/HLS/4614144_3/2/1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="zvezda" group-title="Федеральные",17. Звезда HD
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
+
+#EXTINF:-1 tvg-id="mir" group-title="Федеральные",18. Мир HD
+https://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+
+#EXTINF:-1 tvg-id="tnt" group-title="Федеральные",19. ТНТ HD
+https://bl.uma.media/live/317850/HLS/4614144_3/2/1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="muztv" group-title="Федеральные",20. Муз-ТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
