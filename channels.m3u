@@ -62,5 +62,35 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
 #EXTINF:-1 tvg-id="muztv" group-title="Федеральные",20. Муз-ТВ
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
 
+#EXTINF:-1 group-title="Развлекательные" tvg-id="super" tvg-logo="https://ngrch.github.io/iptv/logos/subbota.png", 50. Суббота
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
+
+#EXTINF:-1 group-title="Развлекательные" tvg-id="tnt4" tvg-logo="https://ngrch.github.io/iptv/logos/tnt4.png", 51. ТНТ4
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
+
+#EXTINF:-1 group-title="Развлекательные" tvg-id="sts-love" tvg-logo="https://ngrch.github.io/iptv/logos/sts_love.png", 52. СТС Love
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
+
 #EXTINF:-1 tvg-id="russia1-kuban" group-title="Региональные",99. Россия 1 Кубань
 http://radio-live-mg.rtr-vesti.ru/vgtrkrtmp/kuban_r1.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="Кино и сериалы" tvg-id="mosfilm" tvg-logo="https://ngrch.github.io/iptv/logos/mosfilm.png", 200. Мосфильм Золотая коллекция
+http://185.121.1.163:8083/Mosfilm/index.m3u8
+
+#EXTINF:-1 group-title="Кино и сериалы" tvg-id="domkino" tvg-logo="https://ngrch.github.io/iptv/logos/dom_kino.png", 203. Дом Кино
+https://streaming.thestream.cyou/live/44.m3u8
+
+#EXTINF:-1 group-title="Кино и сериалы" tvg-id="domkino-premium" tvg-logo="https://ngrch.github.io/iptv/logos/dom_premium.png", 204. Дом Кино Премиум
+http://185.76.10.53:8080/srv5/dom_kino_premium/playlist.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+
+#EXTINF:-1 group-title="Кино и сериалы" tvg-id="viasat-nature" tvg-logo="https://ngrch.github.io/iptv/logos/viju_nature.png", 206. Viju Nature
+https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
+
+#EXTINF:-1 group-title="Кино и сериалы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", 207. Viju History
+http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
+
+#EXTINF:-1 group-title="Кино и сериалы" tvg-id="kinopremiera-hd" tvg-logo="https://ngrch.github.io/iptv/logos/kinopremiera.png", 208. Кинопремьера
+http://185.121.1.163:8083/Kinopremyera/index.m3u8
+
+#EXTINF:-1 group-title="Кинозалы Kinowalk", 209. Эра VHS
+https://kinowalk.hopto.org/vhs90s_live
