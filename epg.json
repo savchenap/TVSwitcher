@@ -1,0 +1,18 @@
+{
+  "sources": {
+    "iptvx": {
+      "name": "IPTVX|one",
+      "url": "https://iptvx.one/epg/epg.xml.gz"
+    }
+  },
+  "channels": {
+    "1tv.ru": {
+      "source": "iptvx",
+      "epg_id": "pervy"
+    },
+    "russia1.ru": {
+      "source": "iptvx",
+      "epg_id": "rossia1"
+    }
+  }
+}
